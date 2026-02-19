@@ -1,0 +1,1 @@
+what is a multi-tasking OS?|| - an OS that manages multiple proccesses so that they appear to be running simultaneously||    * does this by splitting proccessing time between jobs with a scheduling algorithm|| - multiple programs held in memory at once, but most not being proccessed
